@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Bharathu Raj R
+# Hi, I'm Bharathu Raj R
 
 ### 🛡️ Cybersecurity Enthusiast | Aspiring SOC Analyst
 
