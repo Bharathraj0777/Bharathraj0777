@@ -73,7 +73,7 @@ MFA, and cloud security concepts.
 
 ## 🏆 Certifications & Learning
 
-- EC-Council CEH — In Progress
+- EC-Council CEH 
 - Fortinet Cybersecurity Training
 - TryHackMe
 - Cybersecurity Labs & Practical Projects
